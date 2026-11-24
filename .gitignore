@@ -3,3 +3,6 @@
 *.log
 /bin/
 .env
+# Private audit study notes
+AUDIT_PREP.md
+
