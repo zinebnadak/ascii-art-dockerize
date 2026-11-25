@@ -30,4 +30,9 @@ COPY static ./static
 # Documents the port the server listens on (main.go uses :8080).
 EXPOSE 8080
 
+# Good practice: don't run as root. If the app is ever hacked, the attacker
+# is a normal user who can't change the files in /app.
+RUN adduser -D appuser
+USER appuser
+
 CMD ["./ascii-art-web"]
