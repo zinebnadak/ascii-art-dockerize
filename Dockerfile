@@ -12,6 +12,13 @@ RUN go build -o /ascii-art-web .
 # RUN
 # A tiny Linux image: only what is needed to run the program.
 FROM alpine:3.22
+
+# Metadata (standard OCI label names). Containers made from this image inherit them.
+LABEL org.opencontainers.image.title="ascii-art-web-dockerize" \
+      org.opencontainers.image.description="Go web server that turns text into ASCII art" \
+      org.opencontainers.image.authors="zinebnadak" \
+      org.opencontainers.image.version="1.0.0"
+
 WORKDIR /app
 
 # The server opens these folders by relative path
