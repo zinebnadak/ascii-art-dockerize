@@ -4,7 +4,11 @@ A small web page that turns your text into ASCII art, now packed into a **Docker
 
 ## Authors
 - Zineb Nadak (zinebnadak)
-- Unknown (github-username)
+- Joanne Magno (joanmagno)
+
+## Images
+![The site running in a Docker container](images/pic1.png)
+
 
 ## How it works
 ascii-art-web-dockerize is the Go HTTP server from our previous project, ascii-art-web-stylize version, running inside Docker. You type a text, pick a banner (`standard`, `shadow` or `thinkertoy`), and the server sends back the page with your text drawn in ASCII art.
